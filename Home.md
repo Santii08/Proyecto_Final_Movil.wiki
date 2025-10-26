@@ -122,41 +122,6 @@ El proyecto busca optimizar la movilidad universitaria mediante tecnología, sos
 <p data-start="3489" data-end="3562">El backend maneja más de 100 solicitudes simultáneas sin fallas críticas.</p>
 </li>
 </ul>
-<hr data-start="3564" data-end="3567">
-<h2 data-start="3569" data-end="3592">Historias de Usuario</h2>
-<h3 data-start="3594" data-end="3603">HU-01</h3>
-<p data-start="3604" data-end="3712"><strong data-start="3604" data-end="3612">Como</strong> conductor, <strong data-start="3624" data-end="3634">quiero</strong> publicar mi ruta diaria <strong data-start="3659" data-end="3671">para que</strong> los pasajeros puedan reservar un cupo.</p>
-<p data-start="3714" data-end="3742"><strong data-start="3714" data-end="3742">Criterios de aceptación:</strong></p>
-<ul data-start="3743" data-end="3871">
-<li data-start="3743" data-end="3800">
-<p data-start="3745" data-end="3800">Se debe poder ingresar origen, destino, hora y cupos.</p>
-</li>
-<li data-start="3801" data-end="3871">
-<p data-start="3803" data-end="3871">La publicación debe mostrarse en el listado de viajes disponibles.</p>
-</li>
-</ul>
-<h3 data-start="3873" data-end="3882">HU-02</h3>
-<p data-start="3883" data-end="3988"><strong data-start="3883" data-end="3891">Como</strong> pasajero, <strong data-start="3902" data-end="3912">quiero</strong> ver las rutas disponibles hacia mi universidad <strong data-start="3960" data-end="3968">para</strong> reservar un cupo.</p>
-<p data-start="3990" data-end="4018"><strong data-start="3990" data-end="4018">Criterios de aceptación:</strong></p>
-<ul data-start="4019" data-end="4152">
-<li data-start="4019" data-end="4090">
-<p data-start="4021" data-end="4090">El sistema muestra los viajes filtrados por hora o punto de salida.</p>
-</li>
-<li data-start="4091" data-end="4152">
-<p data-start="4093" data-end="4152">Al reservar, se actualiza el número de cupos disponibles.</p>
-</li>
-</ul>
-<h3 data-start="4154" data-end="4163">HU-03</h3>
-<p data-start="4164" data-end="4269"><strong data-start="4164" data-end="4172">Como</strong> pasajero, <strong data-start="4183" data-end="4193">quiero</strong> comunicarme con el conductor <strong data-start="4223" data-end="4231">para</strong> coordinar el viaje de forma segura.</p>
-<p data-start="4271" data-end="4299"><strong data-start="4271" data-end="4299">Criterios de aceptación:</strong></p>
-<ul data-start="4300" data-end="4398">
-<li data-start="4300" data-end="4344">
-<p data-start="4302" data-end="4344">El chat permite mensajes en tiempo real.</p>
-</li>
-<li data-start="4345" data-end="4398">
-<p data-start="4347" data-end="4398">Se desactiva automáticamente al finalizar el viaje.</p>
-</li>
-</ul>
 <hr data-start="4400" data-end="4403">
 <h2 data-start="4405" data-end="4422">Requerimientos</h2>
 <h3 data-start="4424" data-end="4454">Requerimientos Funcionales</h3>
@@ -213,7 +178,7 @@ El proyecto busca optimizar la movilidad universitaria mediante tecnología, sos
 <p data-start="5388" data-end="5418">Control de versiones: GitHub</p>
 </li>
 </ul>
-<p data-start="5420" data-end="5517">Se recomienda documentar el flujo de datos y agregar un diagrama de arquitectura en esta sección.</p>
+<p data-start="5420" data-end="5517"></p>
 <hr data-start="5519" data-end="5522">
 <h2 data-start="5524" data-end="5550">Riesgos y Contramedidas</h2>
 <div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
