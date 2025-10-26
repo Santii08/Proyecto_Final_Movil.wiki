@@ -217,7 +217,6 @@ El proyecto busca optimizar la movilidad universitaria mediante tecnología, sos
 <hr data-start="5519" data-end="5522">
 <h2 data-start="5524" data-end="5550">Riesgos y Contramedidas</h2>
 <div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
-## Riesgos y contramedidas
 
 | Riesgo | Impacto | Probabilidad | Estrategia de mitigacion |
 | --- | --- | --- | --- |
