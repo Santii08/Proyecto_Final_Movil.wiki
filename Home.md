@@ -217,12 +217,14 @@ El proyecto busca optimizar la movilidad universitaria mediante tecnología, sos
 <hr data-start="5519" data-end="5522">
 <h2 data-start="5524" data-end="5550">Riesgos y Contramedidas</h2>
 <div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
-Riesgo | Impacto | Probabilidad | Estrategia de Mitigación
--- | -- | -- | --
-Fallos en la API de geolocalización | Alto | Media | Implementar caché local y fallback a coordenadas guardadas.
-Pérdida de conexión a internet | Medio | Alta | Permitir modo offline con reintentos automáticos.
-Descoordinación del equipo | Medio | Media | Usar GitHub Projects y reuniones semanales.
-Problemas de privacidad de datos | Alto | Baja | Aplicar cifrado y control de acceso por roles.
+## Riesgos y contramedidas
+
+| Riesgo | Impacto | Probabilidad | Estrategia de mitigacion |
+| --- | --- | --- | --- |
+| Fallos en la API de geolocalizacion | Alto | Media | Implementar cache local y fallback a coordenadas guardadas. |
+| Perdida de conexion a internet | Medio | Alta | Permitir modo offline con reintentos automaticos. |
+| Descoordinacion del equipo | Medio | Media | Usar GitHub Projects y reuniones semanales. |
+| Problemas de privacidad de datos | Alto | Baja | Aplicar cifrado y control de acceso por roles. |
 
 </div></div>
 <hr data-start="6528" data-end="6531">
