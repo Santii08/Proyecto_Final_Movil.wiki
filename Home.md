@@ -25,7 +25,7 @@ El proyecto busca optimizar la movilidad universitaria mediante tecnología, sos
 <p data-start="1144" data-end="1185"><a data-start="1144" data-end="1185" class="decorated-link" rel="noopener" href="#criterios-de-%C3%A9xito">Criterios de Éxito<span aria-hidden="true" class="ms-0.5 inline-block align-middle leading-none"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" data-rtl-flip="" class="block h-[0.75em] w-[0.75em] stroke-current stroke-[0.75]"><path d="M14.3349 13.3301V6.60645L5.47065 15.4707C5.21095 15.7304 4.78895 15.7304 4.52925 15.4707C4.26955 15.211 4.26955 14.789 4.52925 14.5293L13.3935 5.66504H6.66011C6.29284 5.66504 5.99507 5.36727 5.99507 5C5.99507 4.63273 6.29284 4.33496 6.66011 4.33496H14.9999L15.1337 4.34863C15.4369 4.41057 15.665 4.67857 15.665 5V13.3301C15.6649 13.6973 15.3672 13.9951 14.9999 13.9951C14.6327 13.9951 14.335 13.6973 14.3349 13.3301Z"></path></svg></span></a></p>
 </li>
 <li data-start="1186" data-end="1233">
-<p data-start="1188" data-end="1233"><a data-start="1188" data-end="1233" class="decorated-link" rel="noopener" href="#historias-de-usuario">Historias de Usuario<span aria-hidden="true" class="ms-0.5 inline-block align-middle leading-none"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" data-rtl-flip="" class="block h-[0.75em] w-[0.75em] stroke-current stroke-[0.75]"><path d="M14.3349 13.3301V6.60645L5.47065 15.4707C5.21095 15.7304 4.78895 15.7304 4.52925 15.4707C4.26955 15.211 4.26955 14.789 4.52925 14.5293L13.3935 5.66504H6.66011C6.29284 5.66504 5.99507 5.36727 5.99507 5C5.99507 4.63273 6.29284 4.33496 6.66011 4.33496H14.9999L15.1337 4.34863C15.4369 4.41057 15.665 4.67857 15.665 5V13.3301C15.6649 13.6973 15.3672 13.9951 14.9999 13.9951C14.6327 13.9951 14.335 13.6973 14.3349 13.3301Z"></path></svg></span></a></p>
+<p data-start="1188" data-end="1233"><a data-start="1188" data-end="1233" class="decorated-link" rel="noopener" href="https://github.com/Santii08/Proyecto_Final_Movil/wiki/Historias_de_Usuario_UniRide">Historias de Usuario<span aria-hidden="true" class="ms-0.5 inline-block align-middle leading-none"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" data-rtl-flip="" class="block h-[0.75em] w-[0.75em] stroke-current stroke-[0.75]"><path d="M14.3349 13.3301V6.60645L5.47065 15.4707C5.21095 15.7304 4.78895 15.7304 4.52925 15.4707C4.26955 15.211 4.26955 14.789 4.52925 14.5293L13.3935 5.66504H6.66011C6.29284 5.66504 5.99507 5.36727 5.99507 5C5.99507 4.63273 6.29284 4.33496 6.66011 4.33496H14.9999L15.1337 4.34863C15.4369 4.41057 15.665 4.67857 15.665 5V13.3301C15.6649 13.6973 15.3672 13.9951 14.9999 13.9951C14.6327 13.9951 14.335 13.6973 14.3349 13.3301Z"></path></svg></span></a></p>
 </li>
 <li data-start="1234" data-end="1399">
 <p data-start="1236" data-end="1269"><a data-start="1236" data-end="1269" class="decorated-link" rel="noopener" href="#requerimientos">Requerimientos<span aria-hidden="true" class="ms-0.5 inline-block align-middle leading-none"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" data-rtl-flip="" class="block h-[0.75em] w-[0.75em] stroke-current stroke-[0.75]"><path d="M14.3349 13.3301V6.60645L5.47065 15.4707C5.21095 15.7304 4.78895 15.7304 4.52925 15.4707C4.26955 15.211 4.26955 14.789 4.52925 14.5293L13.3935 5.66504H6.66011C6.29284 5.66504 5.99507 5.36727 5.99507 5C5.99507 4.63273 6.29284 4.33496 6.66011 4.33496H14.9999L15.1337 4.34863C15.4369 4.41057 15.665 4.67857 15.665 5V13.3301C15.6649 13.6973 15.3672 13.9951 14.9999 13.9951C14.6327 13.9951 14.335 13.6973 14.3349 13.3301Z"></path></svg></span></a></p>
@@ -122,9 +122,10 @@ El proyecto busca optimizar la movilidad universitaria mediante tecnología, sos
 <p data-start="3489" data-end="3562">El backend maneja más de 100 solicitudes simultáneas sin fallas críticas.</p>
 </li>
 </ul>
+
 <hr data-start="4400" data-end="4403">
-<h2 data-start="4405" data-end="4422">Requerimientos</h2>
-<h3 data-start="4424" data-end="4454">Requerimientos Funcionales</h3>
+<h2 data-start="4405" data-end="4422" id="requerimientos">Requerimientos</h2>
+<h3 data-start="4424" data-end="4454" id="requerimientos-funcionales">Requerimientos Funcionales</h3>
 <ul data-start="4456" data-end="4702">
 <li data-start="4456" data-end="4515">
 <p data-start="4458" data-end="4515">RF1. Registro y autenticación con correo institucional.</p>
@@ -142,7 +143,7 @@ El proyecto busca optimizar la movilidad universitaria mediante tecnología, sos
 <p data-start="4655" data-end="4702">RF5. Visualización en mapa con geolocalización.</p>
 </li>
 </ul>
-<h3 data-start="4704" data-end="4737">Requerimientos No Funcionales</h3>
+<h3 data-start="4704" data-end="4737" id="requerimientos-no-funcionales">Requerimientos No Funcionales</h3>
 <ul data-start="4739" data-end="4990">
 <li data-start="4739" data-end="4803">
 <p data-start="4741" data-end="4803">RNF1. La aplicación debe funcionar en Android 10 o superior.</p>
@@ -158,18 +159,18 @@ El proyecto busca optimizar la movilidad universitaria mediante tecnología, sos
 </li>
 </ul>
 <hr data-start="4992" data-end="4995">
-<h2 data-start="4997" data-end="5026">Arquitectura y Tecnologías</h2>
+<h2 data-start="4997" data-end="5026" id="arquitectura-y-tecnologías">Arquitectura y Tecnologías</h2>
 <p data-start="5028" data-end="5172">El proyecto se basa en una arquitectura <strong data-start="5068" data-end="5088">cliente-servidor</strong>, donde la aplicación móvil se comunica con un backend a través de una <strong data-start="5159" data-end="5171">API REST</strong>.</p>
 <p data-start="5174" data-end="5206"><strong data-start="5174" data-end="5206">Stack tecnológico propuesto:</strong></p>
 <ul data-start="5207" data-end="5418">
 <li data-start="5207" data-end="5255">
-<p data-start="5209" data-end="5255">Frontend móvil: React Native (Expo) o Kotlin</p>
+<p data-start="5209" data-end="5255">Frontend móvil: React Native (Expo)</p>
 </li>
 <li data-start="5256" data-end="5298">
-<p data-start="5258" data-end="5298">Backend: Supabase / Firebase / Node.js</p>
+<p data-start="5258" data-end="5298">Backend: Node.js</p>
 </li>
 <li data-start="5299" data-end="5339">
-<p data-start="5301" data-end="5339">Base de datos: PostgreSQL / Supabase</p>
+<p data-start="5301" data-end="5339">Base de datos: Supabase</p>
 </li>
 <li data-start="5340" data-end="5385">
 <p data-start="5342" data-end="5385">Geolocalización: Google Maps API o Mapbox</p>
@@ -180,7 +181,7 @@ El proyecto busca optimizar la movilidad universitaria mediante tecnología, sos
 </ul>
 <p data-start="5420" data-end="5517"></p>
 <hr data-start="5519" data-end="5522">
-<h2 data-start="5524" data-end="5550">Riesgos y Contramedidas</h2>
+<h2 data-start="5524" data-end="5550" id="riesgos-y-contramedidas">Riesgos y Contramedidas</h2>
 <div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
 
 | Riesgo | Impacto | Probabilidad | Estrategia de mitigacion |
@@ -191,8 +192,28 @@ El proyecto busca optimizar la movilidad universitaria mediante tecnología, sos
 | Problemas de privacidad de datos | Alto | Baja | Aplicar cifrado y control de acceso por roles. |
 
 </div></div>
+
+<hr>
+<h2 id="cronograma-de-desarrollo">Cronograma de Desarrollo</h2>
+<table>
+  <thead>
+    <tr>
+      <th>Fase</th>
+      <th>Actividad</th>
+      <th>Fecha estimada</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td>Semana 1</td><td>Definición de requerimientos e historias de usuario</td><td>21–28 oct</td></tr>
+    <tr><td>Semana 2</td><td>Diseño UI/UX en Figma</td><td>29 oct – 3 nov</td></tr>
+    <tr><td>Semana 3</td><td>Desarrollo frontend (pantallas principales)</td><td>4–10 nov</td></tr>
+    <tr><td>Semana 4</td><td>Integración backend y pruebas</td><td>11–17 nov</td></tr>
+    <tr><td>Semana 5</td><td>Testing, presentación y despliegue</td><td>18–24 nov</td></tr>
+  </tbody>
+</table>
+
 <hr data-start="6528" data-end="6531">
-<h2 data-start="6533" data-end="6557">Referencias y Enlaces</h2>
+<h2 data-start="6533" data-end="6557" id="referencias-y-enlaces">Referencias y Enlaces</h2>
 <ul data-start="6559" data-end="6673">
 <li data-start="6559" data-end="6586">
 <p data-start="6561" data-end="6586"><a data-start="6561" data-end="6584" class="decorated-link" rel="noopener" href="#">Repositorio GitHub<span aria-hidden="true" class="ms-0.5 inline-block align-middle leading-none"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" xmlns="http://www.w3.org/2000/svg" data-rtl-flip="" class="block h-[0.75em] w-[0.75em] stroke-current stroke-[0.75]"><path d="M14.3349 13.3301V6.60645L5.47065 15.4707C5.21095 15.7304 4.78895 15.7304 4.52925 15.4707C4.26955 15.211 4.26955 14.789 4.52925 14.5293L13.3935 5.66504H6.66011C6.29284 5.66504 5.99507 5.36727 5.99507 5C5.99507 4.63273 6.29284 4.33496 6.66011 4.33496H14.9999L15.1337 4.34863C15.4369 4.41057 15.665 4.67857 15.665 5V13.3301C15.6649 13.6973 15.3672 13.9951 14.9999 13.9951C14.6327 13.9951 14.335 13.6973 14.3349 13.3301Z"></path></svg></span></a></p>
@@ -209,3 +230,4 @@ El proyecto busca optimizar la movilidad universitaria mediante tecnología, sos
 </ul>
 <!--EndFragment-->
 </body>
+</html>
