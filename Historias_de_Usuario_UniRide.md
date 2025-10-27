@@ -361,3 +361,9 @@ Cada historia se presenta con su descripción, criterios de aceptación y flujos
 <!--EndFragment-->
 </body>
 </html>
+
+<hr>
+
+<h2>Figma</h2>
+
+https://www.figma.com/design/PNjmxGoIyB5nv3CinaROA4/Sin-t%C3%ADtulo?node-id=0-1&t=HnwwuWHdCVqNxKJS-1
