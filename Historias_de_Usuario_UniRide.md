@@ -366,4 +366,4 @@ Cada historia se presenta con su descripción, criterios de aceptación y flujos
 
 <h2>Figma</h2>
 
-https://www.figma.com/design/PNjmxGoIyB5nv3CinaROA4/Sin-t%C3%ADtulo?node-id=0-1&t=HnwwuWHdCVqNxKJS-1
+https://www.figma.com/design/4iQYp84ovGLPEmXTvrpbHx/UniRide?node-id=0-1&t=H0ZuLHyHLVWP28LF-1
